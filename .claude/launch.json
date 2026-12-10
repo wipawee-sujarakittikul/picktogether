@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "picktogether",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["PORT=3187", "node", "server.js"],
+      "port": 3187
+    }
+  ]
+}

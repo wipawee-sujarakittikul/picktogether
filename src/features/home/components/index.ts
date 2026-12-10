@@ -1,0 +1,5 @@
+export { default as CategoryExplorer } from './CategoryExplorer'
+export { default as HomeHero } from './HomeHero'
+export { default as HowItWorks } from './HowItWorks'
+export { default as RoomJoinForm } from './RoomJoinForm'
+export { default as TemplateList } from './TemplateList'

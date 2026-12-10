@@ -1,0 +1,279 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #f7f8f5;
+  --foreground: #202b2a;
+  --card: #ffffff;
+  --card-foreground: #202b2a;
+  --popover: #ffffff;
+  --popover-foreground: #202b2a;
+  --primary: #073b3a;
+  --primary-foreground: #ffffff;
+  --secondary: #d8efeb;
+  --secondary-foreground: #073b3a;
+  --muted: #edf7f4;
+  --muted-foreground: #526b67;
+  --accent: #d8efeb;
+  --accent-foreground: #073b3a;
+  --highlight: #b4502f;
+  --highlight-soft: #fdf4ea;
+  --destructive: #b3261e;
+  --border: #dce8e4;
+  --input: #c6d8d4;
+  --ring: #c85b38;
+  --wash: #d6eeef;
+  --tile: #ffffff;
+  --nav: #223033;
+  --nav-foreground: #e3f4f2;
+  --radius: 0.875rem;
+  --cat: #168b86;
+  --slice-1: #e56b4a;
+  --slice-2: #7968d8;
+  --slice-3: #4e89c7;
+  --slice-4: #389a78;
+  --slice-5: #d7ab36;
+  --slice-6: #d96e93;
+}
+
+.dark {
+  --background: #0c1213;
+  --foreground: #f1f8f7;
+  --card: #1a2527;
+  --card-foreground: #f1f8f7;
+  --popover: #223033;
+  --popover-foreground: #f1f8f7;
+  --primary: #7fe0d2;
+  --primary-foreground: #04201e;
+  --secondary: #24494a;
+  --secondary-foreground: #e4fbf7;
+  --muted: #2a3a3d;
+  --muted-foreground: #b3cbc8;
+  --accent: #1f5953;
+  --accent-foreground: #f1fffc;
+  --highlight: #ffa07f;
+  --highlight-soft: #43291f;
+  --destructive: #ff8a80;
+  --border: #3d5256;
+  --input: #5d7b80;
+  --ring: #ffa07f;
+  --wash: #14383b;
+  --tile: #243336;
+  --nav: #27393d;
+  --nav-foreground: #eefaf8;
+}
+
+[data-category='food'] {
+  --cat: #e56b4a;
+}
+
+[data-category='movies'] {
+  --cat: #7968d8;
+}
+
+[data-category='travel'] {
+  --cat: #4e89c7;
+}
+
+[data-category='activities'] {
+  --cat: #389a78;
+}
+
+[data-category='games'] {
+  --cat: #b78a15;
+}
+
+[data-category='shopping'],
+[data-category='dates'] {
+  --cat: #d96e93;
+}
+
+[data-category='schedule'] {
+  --cat: #4d9dac;
+}
+
+@theme inline {
+  --font-sans: 'Manrope', 'IBM Plex Sans Thai', sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-highlight-soft: var(--highlight-soft);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-cat: var(--cat);
+  --color-wash: var(--wash);
+  --color-tile: var(--tile);
+  --color-nav: var(--nav);
+  --color-nav-foreground: var(--nav-foreground);
+  --color-slice-1: var(--slice-1);
+  --color-slice-2: var(--slice-2);
+  --color-slice-3: var(--slice-3);
+  --color-slice-4: var(--slice-4);
+  --color-slice-5: var(--slice-5);
+  --color-slice-6: var(--slice-6);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.15);
+  --radius-2xl: calc(var(--radius) * 1.4);
+  --radius-3xl: calc(var(--radius) * 1.6);
+}
+
+@utility type-display {
+  font-size: clamp(2.25rem, 1.4rem + 4vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+@utility type-h1 {
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+@utility type-h2 {
+  font-size: clamp(1.35rem, 1.15rem + 1vw, 1.75rem);
+  line-height: 1.3;
+}
+
+@utility type-h3 {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+@utility type-body-l {
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
+  line-height: 1.65;
+}
+
+@utility type-body-m {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+@utility type-body-s {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@utility type-caption {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+@utility card-surface {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-3xl);
+  background: var(--card);
+  box-shadow: 0 14px 40px color-mix(in srgb, var(--primary) 8%, transparent);
+}
+
+@utility tile {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-2xl);
+  background: var(--tile);
+}
+
+@utility lift {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 30px color-mix(in srgb, var(--primary) 12%, transparent);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+@utility choice {
+  display: flex;
+  min-height: 3.5rem;
+  cursor: pointer;
+  align-items: center;
+  gap: 0.75rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-2xl);
+  background: var(--tile);
+  padding: 0.75rem 1rem;
+  transition:
+    transform 200ms ease,
+    border-color 200ms ease,
+    background-color 200ms ease;
+
+  &:hover {
+    border-color: var(--input);
+  }
+
+  &:active {
+    transform: scale(0.99);
+  }
+
+  &:has(:checked) {
+    border-color: var(--primary);
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  &:has(:focus-visible) {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  body {
+    @apply min-h-dvh min-w-80 bg-background font-sans text-foreground antialiased transition-colors duration-300;
+  }
+
+  button:not(:disabled),
+  [role='button'],
+  summary {
+    cursor: pointer;
+  }
+
+  button {
+    @apply transition-transform active:scale-[0.97];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
